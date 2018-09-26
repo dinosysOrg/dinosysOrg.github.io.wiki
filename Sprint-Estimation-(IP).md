@@ -15,7 +15,11 @@ By **PREPARED**, it means a backlog should have:
 ### TECHNICAL TASK
 - If it's a technical task, it should explain the work and why the team should do it
 (Technical tasks can be refactoring, integrate API, prepare Staging server, etc.)
+![](https://2.pik.vn/2018e3a70433-9570-4045-aafe-a5d07539257e.png)
 
+### BUG
+- Explanation of current behavior and expected behavior
+![](https://2.pik.vn/2018b97fa911-6f00-468d-aefc-432ea077a8c9.png)
 
 ## Prepare for Sprint Estimation
 There should be a list of backlogs 
