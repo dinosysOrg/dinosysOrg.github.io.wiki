@@ -4,13 +4,13 @@ It's the meeting for PM/BA to present the list of backlogs that are already prep
 By **PREPARED**, it means a backlog should have:
 ### STORY
 - It should have a user, the action and the purpose
-(You can write a story in the form: AS A <user>, I CAN <do something>, SO THAT <purpose>)
+(You can write a story in the form: AS A **USER**, I CAN **DO SOMETHING**, SO THAT **PURPOSE**)
 
 - The detailed user flow of the story
-![Estimation2](https://2.pik.vn/201873ea7e5e-5303-48c9-9969-c93fc334a853.png)
+![](https://2.pik.vn/201873ea7e5e-5303-48c9-9969-c93fc334a853.png)
 
 - If it's a Front-end story, it should have a UI design
-![Estimation3](https://2.pik.vn/20181c027530-6aa8-46c0-95cd-a4b15ce9842b.jpg)
+![](https://2.pik.vn/20181c027530-6aa8-46c0-95cd-a4b15ce9842b.jpg)
 
 ### TECHNICAL TASK
 - If it's a technical task, it should explain the work and why the team should do it
