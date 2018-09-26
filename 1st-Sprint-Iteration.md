@@ -1,4 +1,4 @@
-# Why 1st Sprint important?
+# Why is 1st Sprint important?
 1st Sprint is the time team members start to work together. Hence, this is the time for PM/BA to get everyone on the same page and setup working environment. This will boost team speed faster and increase work efficiency
 
 # What to do during the 1st Sprint
@@ -24,6 +24,6 @@ Beside feature implementation that you should plan during normal sprint planning
 - You can use this Slack channel to watch over the current progress easier
 ![](https://2.pik.vn/2018220749ba-7d53-4c0d-98dd-d6054357f42e.png)
 ## Bugsnag
-- Bugsnag is the bug report tool that Dinovative uses to record crash events in different environments: Production, Staging, etc.
+- Bugsnag is the bug report tool that Dinovative uses to record crash events in multiple environments: Production, Staging, etc.
 - Bugsnag is excellent in recording crashes in mobile application to give developers more insights of what happened and what needed to fix
 ![](https://2.pik.vn/201819cb77eb-ff04-4e04-8108-54510a70875b.png)
