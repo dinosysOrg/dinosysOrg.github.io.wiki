@@ -1,5 +1,6 @@
 ## What is the Sprint Estimation?
 It's the meeting for PM/BA to present the list of backlogs that are already prepared and ready to be developed.
+
 By **PREPARED**, it means a backlog should have:
 ### STORY
 - It should have a user, the action and the purpose
