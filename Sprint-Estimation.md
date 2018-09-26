@@ -1,5 +1,5 @@
 # What is the Sprint Estimation?
-It's the meeting for you to present the list of backlogs that are already prepared and ready to be developed.
+It's the meeting for you to present the list of backlogs that are already prepared and ready to be developed so that you can collect their estimations to plan next iteration.
 
 By **PREPARED**, it means a backlog should have:
 ## STORY
