@@ -16,4 +16,5 @@ Jira Board will list all created sprint for PM/BA to schedule backlogs easily.
 - You should explain to the team on upcoming project priority and associated backlogs
 - Each backlog/task should be assigned to a single team member with correct component
 ![](https://2.pik.vn/20188673c24c-123a-496b-b851-59388ec93152.png)
-- In case backlog has subtasks, you only need to assign subtasks ticket
+- In case backlog has subtasks, you only need to assign subtask tickets
+- The meeting will end when all tickets are properly assigned and team understand what they need to do
