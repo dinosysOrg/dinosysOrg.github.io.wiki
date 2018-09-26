@@ -7,7 +7,7 @@ By **PREPARED**, it means a backlog should have:
 (You can write a story in the form: AS A **USER**, I CAN **DO SOMETHING**, SO THAT **PURPOSE**)
 
 - The detailed user flow of the story
-![](https://2.pik.vn/201873ea7e5e-5303-48c9-9969-c93fc334a853.png)
+![](https://2.pik.vn/2018767547bc-75b4-40f7-8456-6c041cba0642.png)
 
 - If it's a Front-end story, it should have a UI design
 ![](https://2.pik.vn/20181c027530-6aa8-46c0-95cd-a4b15ce9842b.jpg)
