@@ -19,3 +19,8 @@ Beside feature implementation that you should plan during normal sprint planning
 - CI/CD helps to automate deployment process so that new pull requests will be automatically updated in Staging environment
 - Getting CI/CD earlier reduces the need for manual deployment and give PM/BA access to newest codes every time there are new pull requests to QA and verification
 ![](https://2.pik.vn/2018dac26343-21e3-4e60-9455-3201023c3a32.jpg)
+## Setup Slack Bot
+- Setup Jenkins integration with Slack will automatically post current deployment progress to Slack
+- You can use this Slack channel to watch over the current progress easier
+![](https://2.pik.vn/2018220749ba-7d53-4c0d-98dd-d6054357f42e.png)
+## Bugsnag
