@@ -8,9 +8,13 @@ Beside feature implementation that you should plan during normal sprint planning
 - The team will consist of different developers, who will have different coding style
 - During the 1st Sprint Planning, you should ask developers to come up with a unified coding convention to make sure the source code is clean and won't face any related issues during later iterations
 ![](https://2.pik.vn/20186324a1c0-a92d-4a3f-bebf-81e48574e76f.jpg)
+## Setup Github Repository
+- This is not a PM/BA task but a good practice for project team to make sure all code are merged to proper branches
+- There should be MASTER branch (for production environment), STAGING branch (for staging environment) and other develop branches
 ## Setup Staging Environment
 - Getting staging environment ready after the 1st sprint should give PM/BA access to feature implementation quicker in order to test and feedback on date 1
 - Depended on the project deliverable, staging environment should be setup on the same environment as production (On premise, AWS, Digital Ocean, etc.) so that team can reduce the time it needs to adapt to production deployment later in the project phase
+![](https://2.pik.vn/20187a22ca50-16d8-4c74-92c3-6a19726f4fe8.png)
 ## Setup CI/CD
 - CI/CD helps to automate deployment process so that new pull requests will be automatically updated in Staging environment
 - Getting CI/CD earlier reduces the need for manual deployment and give PM/BA access to newest codes every time there are new pull requests to QA and verification
