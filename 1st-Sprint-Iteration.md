@@ -1,5 +1,5 @@
 # Why 1st Sprint important?
-1st Sprint is the time team members start to work together. Hence, this is the time for PM/BA to get everyone on the same page and setup working environment. This will ensure the team to speed up faster and get higher efficiency.
+1st Sprint is the time team members start to work together. Hence, this is the time for PM/BA to get everyone on the same page and setup working environment. This will boost team speed faster and increase work efficiency
 
 # What to do during the 1st Sprint
 Beside feature implementation that you should plan during normal sprint planning, here are the list of tasks you should also discuss and plan
