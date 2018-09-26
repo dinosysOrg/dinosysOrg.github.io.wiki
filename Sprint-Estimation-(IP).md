@@ -38,8 +38,8 @@ Sprint Estimation should be conducted during the prior Sprints to estimate upcom
 - There are APIs: BE prepares API, FE integrates API from BE
 ## Estimation Gather
 - Developers will estimate how long it should take to complete the task by **HOUR**
-- At Dinovative, the estimation **MUST** include all times it take for the feature to be ready in Staging. It means from RESEACH, CODE, CODE REVIEW, PULL REQUEST, DEPLOY
-![](https://2.pik.vn/2018be3c1afb-43e2-4247-b780-9b26db983dc1.png)
+- At Dinovative, the estimation **MUST** include all times it take for the feature to be ready in Staging. It means from RESEARCH, CODE, CODE REVIEW, UNIT TEST, PULL REQUEST, DEPLOY, etc.
+![](https://2.pik.vn/2018e1ff4d50-e1c3-4cd2-b57e-b7e207331c96.png)
 - The final number **MUST** be agreed by all members. If there are discrepancies, you should ask for reasons so all team members can decide on the agreed final estimation.
 - Final number will be written down to Original Estimation in the Jira ticket
 ![](https://2.pik.vn/20180920e63d-763d-43e4-ab94-4487a25cb9d9.png)
