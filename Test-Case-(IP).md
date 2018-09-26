@@ -1,1 +1,11 @@
-sdfsdfdsf
+# What is Test Case?
+A TEST CASE is a set of conditions or variables under which a tester will determine whether a system under test satisfies requirements or works correctly.
+
+The process of developing test cases can also help find problems in the requirements or design of an application.
+
+# When and how should PM/BA write Test Case?
+## Test driven development
+- After design phase when annotated UI or wireframe is ready, you should start to construct Test Case document
+
+## Test Case template
+https://drive.google.com/drive/u/1/folders/1AyjeH_kI4GSufvm6iPNGiKbOtsfS1nG9
