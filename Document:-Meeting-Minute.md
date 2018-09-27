@@ -14,5 +14,5 @@ https://docs.google.com/document/d/1FdImK8OaN1WWz8FLz_1BMoDLZMXzAiHpj2A6MeJYV_U/
 ![](https://2.pik.vn/20185649556b-b691-445f-8a2a-3c12239a1225.png)
 
 # What to do with the meeting minute?
-- Meeting minute should be sent to other parties soon after the meeting ended: same day or the following day
+- Meeting minute should be sent to all stakeholders soon after the meeting ended: same day or the following day
 - Meeting minute should be stored in the Google Drive Project Space: projectName/Minute/ for later access
