@@ -4,3 +4,10 @@
 
 # Template
 https://docs.google.com/document/d/1FdImK8OaN1WWz8FLz_1BMoDLZMXzAiHpj2A6MeJYV_U/edit?usp=sharing
+
+# Rules of Meeting Minute
+- Write **meaningful** sentences.
+![](https://2.pik.vn/2018c56df39b-9685-4a91-a13d-d3357d7b3b75.png)
+- Ask your co-worker, who didn't participate in the meeting to review minute content. If they don't understand, you should explain more in the content.
+- To do list should reflect discussion points in the meeting minute (How did we come to these action points?)
+![](https://2.pik.vn/20185649556b-b691-445f-8a2a-3c12239a1225.png)
