@@ -23,3 +23,7 @@ In Jira, you can fill in like this:
 * Description: Go to screen A, fill in info, submit -> crash
 * A screenshot of error message or screen prior
 ![](https://2.pik.vn/2018162264aa-435a-4862-b0e9-d656a6f4c12d.png)
+
+After raised a ticket, you can drag it to the active Sprint and assign to suitable developer to fix the bug
+
+## A feature ticket is QA passed only when all developments are completed and bug free!
