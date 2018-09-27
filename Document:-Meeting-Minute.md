@@ -5,7 +5,7 @@
 # Template
 https://docs.google.com/document/d/1FdImK8OaN1WWz8FLz_1BMoDLZMXzAiHpj2A6MeJYV_U/edit?usp=sharing
 
-# Rules of Meeting Minute
+# Some Meeting Minute tips
 - Naming should reflect parties and meeting time: Dinovative_VJ_29_7_2018
 - Write **meaningful** sentences.
 ![](https://2.pik.vn/2018c56df39b-9685-4a91-a13d-d3357d7b3b75.png)
