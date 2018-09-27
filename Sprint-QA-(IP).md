@@ -9,7 +9,7 @@
 - In case you detect an unexpected behavior (Bug), you should raise a Jira bug ticket
 ![](https://2.pik.vn/20181acb30c3-9034-4fd3-9749-4afd87ce74cb.png)
 - The ticket should explain carefully:
-*** Environment: Admin Portal, iOS, Android, Web**
+-*** Environment: Admin Portal, iOS, Android, Web**
 * Steps to reproduce
 *** Actual behavior**
 * Expected behavior
