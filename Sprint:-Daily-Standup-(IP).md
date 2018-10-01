@@ -1,6 +1,7 @@
 # What is the Daily Standup?
 It's a short meeting, happens at the beginning of the day, in which the team gathers and shares their progresses, task statuses and what they're going to do during the day
 
+![](https://2.pik.vn/2018939b67aa-04e4-434f-95bd-bc36d0e17be0.jpg)
 Daily Standup happens at 10:00AM and each team should do it separately
 
 # What to discuss during the Daily Standup?
