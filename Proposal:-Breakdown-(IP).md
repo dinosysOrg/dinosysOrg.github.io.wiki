@@ -105,6 +105,12 @@ The common breakdown for customers to register for accounts and platform login
 | Profile Management |Profile Management| As a sysadmin, I can view the list of customer profiles | Table view of all existing customers|
 ||| As a sysadmin, I can view/edit customer profile detail | Detail view of customer profiles, usually including: first name, last name, phone number, email, home address, etc. |
 
+**Backend - Transaction History**
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Profile Management |Transaction History| As a sysadmin, I can view the list of transactions for each profile account | Table view of all transaction|
+||| As a sysadmin, I can view transaction detail | Detail view of transaction, usually including: order number, purchased date, shipping address, billing address, etc. |
+
 **Frontend - Profile Registration**
 
 | Module   |      Sub-module      |  User Story | Detail |
@@ -113,3 +119,23 @@ The common breakdown for customers to register for accounts and platform login
 ||| As a registered customer, I can signin to my account  | Sign In view |
 ||| As a registered customer, I can request to reset my password| Reset password flow|
 ||| As a registered customer, I can signout of my account| Signout logic|
+
+**Frontend - Profile Detail**
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Profile Management |Profile Detail|As a signed in customer, I can view/edit my profile detail|Detail view + edit all profile information|
+||| As a signed in customer, I can edit my password|Change password flow|
+
+**Frontend - Notification View**
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Profile Management |Notification View|As a signed in customer, I can view my push notification list|List of push notification|
+
+**Frontend - Transaction History View**
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Profile Management |Transaction History View|As a signed in customer, I can view the list of my transactions |Transaction List view|
+||| As a signed in customer, I can view my transaction detail| Detail view of a transaction|
