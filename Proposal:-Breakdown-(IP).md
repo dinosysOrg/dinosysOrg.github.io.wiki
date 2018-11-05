@@ -40,10 +40,8 @@ Each user story should be a standalone feature but still contribute to the purpo
 
 Breakdown Template: https://docs.google.com/spreadsheets/d/1pteaBZuqigKtymkOXk3gID1OkVJ7TWUUBTLFL-4BmTw/edit#gid=1788596169
 
-These are modules and user stories that every platform should have:
-
-_**Backend:**_
-
+## Common Breakdown
+### Backend Administration
 **Administration - User Management**
 
 Administration Account
@@ -96,3 +94,15 @@ These are audit log which track all information changes in Admin Portal
 |:----------|:-------------:|:------|:------|
 | Administration |Audit Log| As a sysadmin, I can view audit log| Table view of all information changes including: Old Info, New Info, Changed by, Changed time|
 ||| Audit Log Engine | Engine to record all information changes |
+
+### Profile Management
+The common breakdown for customers to register for accounts and platform login
+
+**Backend - Profile Management**
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Profile Management |Audit Log| As a sysadmin, I can view audit log| Table view of all information changes including: Old Info, New Info, Changed by, Changed time|
+||| Audit Log Engine | Engine to record all information changes |
+
+**Frontend - Profile Registration**
