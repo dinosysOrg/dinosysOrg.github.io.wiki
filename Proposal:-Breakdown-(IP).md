@@ -30,7 +30,8 @@ Each platform should have:
 From the System Module, each module will be broken into user stories.
 Each user story should be a standalone feature but still contribute to the purpose of the system module
 
-Breakdown Template: 
+Breakdown Template: https://docs.google.com/spreadsheets/d/1pteaBZuqigKtymkOXk3gID1OkVJ7TWUUBTLFL-4BmTw/edit#gid=1788596169
+
 These are modules and user stories that every platform should have:
 
 _**Backend:**_
