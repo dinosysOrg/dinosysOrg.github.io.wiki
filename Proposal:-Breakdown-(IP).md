@@ -102,7 +102,14 @@ The common breakdown for customers to register for accounts and platform login
 
 | Module   |      Sub-module      |  User Story | Detail |
 |:----------|:-------------:|:------|:------|
-| Profile Management |Audit Log| As a sysadmin, I can view audit log| Table view of all information changes including: Old Info, New Info, Changed by, Changed time|
-||| Audit Log Engine | Engine to record all information changes |
+| Profile Management |Profile Management| As a sysadmin, I can view the list of customer profiles | Table view of all existing customers|
+||| As a sysadmin, I can view/edit customer profile detail | Detail view of customer profiles, usually including: first name, last name, phone number, email, home address, etc. |
 
 **Frontend - Profile Registration**
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Profile Management |Profile Registration|As a unregistered customer, I can register for an account| Register to create an account|
+||| As a registered customer, I can signin to my account  | Sign In view |
+||| As a registered customer, I can request to reset my password| Reset password flow|
+||| As a registered customer, I can signout of my account| Signout logic|
