@@ -30,6 +30,10 @@ Each platform should have:
 - Frontend module (could be Web + App if they share the same module)
 - Extra system integration (if have)
 
+![](https://2.pik.vn/201863eec765-c155-4d75-b9f0-44e719f32606.png)
+
+![](https://2.pik.vn/201847232ed5-a428-4fe6-9d4d-a66ff72c21b7.png)
+
 ## Define Task Breakdown
 From the System Module, each module will be broken into user stories.
 Each user story should be a standalone feature but still contribute to the purpose of the system module
