@@ -77,9 +77,9 @@ These are technical tasks to implement the role permission
 | Administration |Authorization| Build the permission controller list| List out all permission from controller|
 |||Logic to handle permission| Setup logic |
 
-**Administration - Notification**
+**Administration - Notification (for mobile application)**
 
-These are application push notifications (for mobile application)
+These are application push notifications
 
 | Module   |      Sub-module      |  User Story | Detail |
 |:----------|:-------------:|:------|:------|
@@ -87,3 +87,12 @@ These are application push notifications (for mobile application)
 |||As a sysadmin, I can view the list of notification message| List of push notifications |
 |||As a sysadmin, I can view/create/edit a notification message detail| Detail view to create/edit/view a notification message|
 |||As a sysadmin, I can push notification message to all users/a single user| Mass push/Single push notification|
+
+**Administration - Audit Log**
+
+These are audit log which track all information changes in Admin Portal
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Administration |Audit Log| As a sysadmin, I can view audit log| Table view of all information changes including: Old Info, New Info, Changed by, Changed time|
+||| Audit Log Engine | Engine to record all information changes |
