@@ -32,5 +32,48 @@ Each user story should be a standalone feature but still contribute to the purpo
 
 These are modules and user stories that every platform should have:
 
-Backend:
+_**Backend:**_
 
+**Administration - User Management**
+
+Administration Account
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Administration |User Management| As a sysadmin, I can login/logout to the admin portal| Login screen + admin authentication|
+|||As an sysadmin, I can view the list of all managing accounts in the Admin Portal|These are administrating accounts that control the the Admin Portal/Backend|
+|||As a sysadmin, I can View/Create/Edit an administrating account detail| Detail screen of administrating accounts, same with create/edit form|
+|||As a sysadmin, I can deactivate/reactivate an administrating account| Admin can deactivate another admin account, in case the administrator left the company|
+|||As a sysadmin, I can assign/remove role from administrating account| Admin can select the role for another admin account, to set permission for admin account|
+
+
+**Administration - Role Management**
+
+These are roles, which define the permission for each administration account
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Administration |Role Management| As a sysadmin, I can view the list of roles in the system| Table view of current existing roles|
+|||As a sysadmin, I can View/Create/Edit a role detail| Detail screen of role, same with create/edit form, and permission|
+|||As a sysadmin, I can deactivate/reactivate a role| Admin can deactivate or reactivate an existing role, to disable it|
+|||As a sysadmin, I can set permission for role| Controller permission view to indicate which functionalities the role is allowed to use (optional as small systems usually don't need) |
+
+**Administration - Authorization Engine**
+
+These are technical tasks to implement the role permission
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Administration |Authorization| Build the permission controller list| List out all permission from controller|
+|||Logic to handle permission| Setup logic |
+
+**Administration - Notification**
+
+These are application push notifications (for mobile application)
+
+| Module   |      Sub-module      |  User Story | Detail |
+|:----------|:-------------:|:------|:------|
+| Administration |Notification| Prepare Firebase to push notification| We're using Firebase service to push notification to mobile application|
+|||As a sysadmin, I can view the list of notification message| List of push notifications |
+|||As a sysadmin, I can view/create/edit a notification message detail| Detail view to create/edit/view a notification message|
+|||As a sysadmin, I can push notification message to all users/a single user| Mass push/Single push notification|
