@@ -21,6 +21,8 @@ Tool: https://www.draw.io/
 
 Sample High Level User Flow: https://www.draw.io/#G1XugPsZ1EPQO_H9Bx3mKVzD6qlAeBjCnk
 
+![](https://2.pik.vn/201877046978-ee39-4523-b0a3-853b425ed615.png)
+
 ## Define High Level System Module
 Based on the High Level User Flow, PM/BA need to breakdown the platform into module level
 Each platform should have:
