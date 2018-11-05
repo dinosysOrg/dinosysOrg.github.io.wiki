@@ -106,6 +106,7 @@ The common breakdown for customers to register for accounts and platform login
 ||| As a sysadmin, I can view/edit customer profile detail | Detail view of customer profiles, usually including: first name, last name, phone number, email, home address, etc. |
 
 **Backend - Transaction History**
+
 | Module   |      Sub-module      |  User Story | Detail |
 |:----------|:-------------:|:------|:------|
 | Profile Management |Transaction History| As a sysadmin, I can view the list of transactions for each profile account | Table view of all transaction|
