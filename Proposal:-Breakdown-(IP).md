@@ -40,6 +40,23 @@ Each user story should be a standalone feature but still contribute to the purpo
 
 Breakdown Template: https://docs.google.com/spreadsheets/d/1pteaBZuqigKtymkOXk3gID1OkVJ7TWUUBTLFL-4BmTw/edit#gid=1788596169
 
+### Breakdown by each module
+* For each module, PM/BA should breakdown both Front-end and Backend at the same time
+* What is the purpose of the module, how do both FE and BE fulfill the purpose?
+* Generally, to develop any module, developers will have to: design data model, admin view to control the information in the model (unless they want to query and insert directly in DB), get/collect data from/to customer's view, handle data logic, return the result
+* How to incorporate these into the breakdown?
+
+| Platform   |      User Story      |  Purpose |
+|:----------|:-------------|:------|
+|Backend|As a sysadmin, I can view the list of customer request|Design the data model, admin view of the data model|
+|Backend|As a sysadmin, I can view/create/edit customer request detail|Create/Edit form to insert into data model, usually serve as the screen after admin clicks on data table entry|
+|Frontend| As a user, I can view the list of my customer request| Customer's view of current user's request|
+|Frontend| As a user, I can view my customer request detail| Additional customer's view of request, in case the list doesn't contain all information|
+|Frontend|As a user, I can submit a new request|Customer's view to create and fill in form and submit button|
+|Backend|Prepare API to POST request (optional)| BE to create API for FE to call to insert into data model|
+|Frontend|Integrate with POST request API (optional)| FE to integrate with the above API from BE|
+|Backend|As a sysadmin, I can approve/reject a customer request| Logic to deal with the request|
+|Frontend|As a user, I can receive notification upon my customer request has been approved/rejected|Customer will be notified when there is a change in their request|
 ## Common Breakdown
 ### Backend Administration
 **Administration - User Management**
