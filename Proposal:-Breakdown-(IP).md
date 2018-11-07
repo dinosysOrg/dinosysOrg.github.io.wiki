@@ -40,6 +40,21 @@ Each user story should be a standalone feature but still contribute to the purpo
 
 Breakdown Template: https://docs.google.com/spreadsheets/d/1pteaBZuqigKtymkOXk3gID1OkVJ7TWUUBTLFL-4BmTw/edit#gid=1788596169
 
+### Divine breakdown into smaller platforms
+* The spreadsheet should be divided into multiple platform based on users:
+* Common groups of user:
+
+|User|Platform|Notes|
+|:----------|:-------------|:------|
+|System Admin (sysadmin)|Admin Portal|The main administration of the BE|
+|Supplier|Supplier Portal|This can be the same with Admin Portal but with limited access on module view|
+|Customer Support|Customer Support Portal|This can be the same with Admin Portal but with limited access on module view|
+|Mobile User|Frontend|User who will use the platform on mobile devices|
+|Web User|Frontend|User who will use the platform on frontend webs|
+
+Depending on the security requirement, Admin Portal can be used for most groups of user, with each group has a limited access based on role and authorization.
+
+In case these Portals need to be deployed on different servers then there will be extra tasks on API connections between them
 ### Breakdown by each module
 * For each module, PM/BA should breakdown both Front-end and Backend at the same time
 * What is the purpose of the module, how do both FE and BE fulfill the purpose?
