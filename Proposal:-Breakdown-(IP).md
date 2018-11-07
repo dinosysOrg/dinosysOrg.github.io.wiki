@@ -52,6 +52,8 @@ Breakdown Template: https://docs.google.com/spreadsheets/d/1pteaBZuqigKtymkOXk3g
 |Backend|As a sysadmin, I can view/create/edit customer request detail|Create/Edit form to insert into data model, usually serve as the screen after admin clicks on data table entry|
 |Frontend| As a user, I can view the list of my customer request| Customer's view of current user's request|
 |Frontend| As a user, I can view my customer request detail| Additional customer's view of request, in case the list doesn't contain all information|
+|Backend| Prepare API to GET request (optional)|BE to create API to send request details to FE|
+|Frontend| Integrate GET request API (optional)|FE to integrate with the above API from BE|
 |Frontend|As a user, I can submit a new request|Customer's view to create and fill in form and submit button|
 |Backend|Prepare API to POST request (optional)| BE to create API for FE to call to insert into data model|
 |Frontend|Integrate with POST request API (optional)| FE to integrate with the above API from BE|
