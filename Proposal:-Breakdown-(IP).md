@@ -74,6 +74,11 @@ In case these Portals need to be deployed on different servers then there will b
 |Frontend|Integrate with POST request API (optional)| FE to integrate with the above API from BE|
 |Backend|As a sysadmin, I can approve/reject a customer request| Logic to deal with the request|
 |Frontend|As a user, I can receive notification upon my customer request has been approved/rejected|Customer will be notified when there is a change in their request|
+
+### System Integration
+* In case the platform need to integrate with external system then it should be reflected in the breakdown as well
+* Usually, it's BE job to collect information from FE, integrate with API from external system to handle logic and return results to FE
+* For payment gateway, sometimes it's FE job to redirect to the gateway web view to input additional information (HSBC, 123Pay, etc.) then make the transaction, collect transactionID and send to BE for data storage
 ## Common Breakdown
 ### Backend Administration
 **Administration - User Management**
