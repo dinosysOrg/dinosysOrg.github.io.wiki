@@ -3,7 +3,10 @@
 - To list out next action points.
 
 # Template
+## Discussion with confirmation
 https://docs.google.com/document/d/1FdImK8OaN1WWz8FLz_1BMoDLZMXzAiHpj2A6MeJYV_U/edit?usp=sharing
+## General discussion
+https://docs.google.com/document/d/1D8hQNicBEqa9BD4jVrTULMwukL3j3LnSoxwM2YvhJGQ/edit?usp=sharing
 
 # Some Meeting Minute tips
 - Naming should reflect parties and meeting time: Dinovative_VJ_29_7_2018
