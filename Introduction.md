@@ -1,4 +1,3 @@
-# Introduction
 ## What does Dinovative Business Analyst do?
 The primary job responsibility of Business Analyst is to communicate with all stakeholders & to elicit, analyze and validate the requirements for changes to business processes, information systems, and policies.
 
@@ -35,7 +34,11 @@ Since handling information is a big part of business analyst work, information s
 * Failure to protect information will result in legal obligations that will cause harmful to Dinovative
 
 # Business Analysis Scope of Work
-## Project Need Gathering
+## Proposal
+
+## UI/UX Design
+## Project Development
+## Project Delivery
 
 ## Stakeholder Management
 Stakeholders generally are all involved people in the project. They can be the client, your boss, designers, developers.
