@@ -28,6 +28,12 @@ Here are some but not all of what Business Analyst do:
 * Balsamiq 3 - a simple wireframe maker tool to help business analyst to visualize features and transfer knowledge with designers
 * Postman - API testing tool
 
+## Information Security
+Since handling information is a big part of business analyst work, information security should be treated as top priority:
+* Every project comes with a NDA (Non Disclosure Agreement) between both parties: client and Dinovative
+* Client information is confidential and must not be disclosed under any circumstances without client's acknowledgement
+* Failure to protect information will result in legal obligations that will cause harmful to Dinovative
+
 # Business Analysis Scope of Work
 ## Project Need Gathering
 
