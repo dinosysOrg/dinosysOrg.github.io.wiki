@@ -28,17 +28,36 @@ Here are some but not all of what Business Analyst do:
 * Balsamiq 3 - a simple wireframe maker tool to help business analyst to visualize features and transfer knowledge with designers
 * Postman - API testing tool
 
-# Business Analysis Technique
-## Stakeholder Analysis
+# Business Analysis Scope of Work
+## Project Need Gathering
+
+## Stakeholder Management
 Stakeholders generally are all involved people in the project. They can be the client, your boss, designers, developers.
 
-Stakeholders Analysis is a process of systematically analyzing and gathering qualitative information to determine whose interest should be taken into account. It helps project leaders and managers to access a stakeholder's interest, positions, alliances and knowledge related to the project.
+Stakeholders Management is a process of systematically analyzing and gathering qualitative information to determine whose interest should be taken into account. It helps project leaders and managers to access a stakeholder's interest, positions, alliances and knowledge related to the project.
 
 * Step 1: Who are your project stakeholders? Your boss, your team, senior executives, prospective customers, your friends, etc.
 * Step 2: Prioritize your stakeholders
+
 | Stakeholders Type | Action |
-|----|----|
+|:----------:|:-------------:|
 | High power, interested people | Manage closely|
 | High power, less interested people| Keep satisfied |
 | Low power, interested people| Keep informed|
 | Low power, less interested people| Monitor with minimum effort|
+
+* Step 3: Identify any conflicts between stakeholders
+* Step 4: Prioritize, reconcile and balance stakeholders
+
+**Things to take care while dealing with stakeholders**
+* Could you eliminate processes, which do not add stakeholder value?
+* How would you communicate with stakeholders?
+* Do your communications encourage stakeholder exchange?
+* Do you communicate the stakeholder the value of the deal?
+
+**Tips to manage your Stakeholders**
+* Do not complain. Accept stakeholders as they are
+* For guaranteed success, get the key leadership involved.
+* Make sure, you involve your stakeholders early in the business analysis process
+* In case of a sensitive issue, ensure full confidentiality to all stakeholders to win their trust.
+* To avoid conflicts, help all stakeholders in realizing their personal gains from the project.
